@@ -1,0 +1,14 @@
+# Quantum teleportation with classical corrections -> CLIFFORD
+qubit psi a b
+h psi
+s psi
+h a
+cx a b
+cx psi a
+h psi
+m1 = measure psi
+m2 = measure a
+if m2:
+    x b
+if m1:
+    z b

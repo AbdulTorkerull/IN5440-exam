@@ -1,0 +1,6 @@
+# Bell state: superposition + entanglement, but only Clifford -> CLIFFORD
+qubit q0 q1
+h q0
+cx q0 q1
+m0 = measure q0
+m1 = measure q1

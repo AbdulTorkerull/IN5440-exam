@@ -1,0 +1,7 @@
+# GHZ state on 4 qubits -> CLIFFORD
+qubit q0 q1 q2 q3
+h q0
+cx q0 q1
+cx q1 q2
+cx q2 q3
+m = measure q3

@@ -1,0 +1,7 @@
+# Arbitrary rotation (as in variational algorithms) -> QUANTUM
+qubit q0 q1
+h q0
+rz q0
+cx q0 q1
+ry q1
+m = measure q1

@@ -1,0 +1,6 @@
+# T on |0> only adds a global phase, so this is really CLIFFORD,
+# but the analysis reports QUANTUM (false alarm, still sound)
+qubit q0
+t q0
+h q0
+m = measure q0

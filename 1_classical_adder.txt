@@ -1,0 +1,8 @@
+# Half adder: only basis-preserving gates -> CLASSICAL
+qubit a b carry
+x a
+x b
+ccx a b carry
+cx a b
+s = measure b
+c = measure carry

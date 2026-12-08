@@ -1,0 +1,7 @@
+# Toffoli looks classical, but the loop can run it after H -> QUANTUM
+qubit a b c
+m = measure a
+while m:
+    ccx a b c
+    h a
+    m = measure a

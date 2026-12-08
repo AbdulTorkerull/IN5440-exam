@@ -1,0 +1,7 @@
+# T followed by T-dagger is the identity, so this is really CLIFFORD,
+# but a syntactic analysis reports QUANTUM (false alarm, still sound)
+qubit q0
+h q0
+t q0
+tdg q0
+m = measure q0
